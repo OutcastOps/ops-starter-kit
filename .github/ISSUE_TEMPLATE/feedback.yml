@@ -1,0 +1,33 @@
+name: Feedback
+description: Tell me what was confusing, what your AI got wrong, or what you'd want added
+title: "Feedback: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying the kit. Answer whichever questions you like. **This page is public.** Please leave out platform project details, task content, and anything private about you or anyone else.
+  - type: input
+    id: app
+    attributes:
+      label: Which AI app did you use?
+      placeholder: For example, Claude desktop on Windows
+  - type: textarea
+    id: confusing
+    attributes:
+      label: What was confusing?
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What did your AI get wrong?
+      description: Describe it in general terms, with no task content
+  - type: textarea
+    id: add
+    attributes:
+      label: What would you want added?
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you post
+      options:
+        - label: I left out project details, task content and anything private
+          required: true
